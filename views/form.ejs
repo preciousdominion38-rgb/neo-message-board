@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Add Message</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="form-container">
+      <h2>Add a New Message</h2>
+      <form action="/new" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <textarea name="text" placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+      <a href="/" class="back-link">← Back to Messages</a>
+    </div>
+  </body>
+</html>
